@@ -1,0 +1,1991 @@
+{
+  "meta": {
+    "name": "荔中联足球队2027年贺岁杯",
+    "shortName": "2027贺岁杯",
+    "organizer": "广州荔中联足球队",
+    "drawSeed": 2027,
+    "format": "7人制",
+    "legs": "双循环",
+    "teams": 5,
+    "scheduleRule": "2026/12/21起至2027/1/18，元旦1/1放假不赛，周一/周五为主、12/30与1/6周三补位，20:30-22:30单场地两场交叉，每半场30分钟，每队8场（主客各4场）",
+    "createdAt": "2026-12-04T17:02:03"
+  },
+  "teams": [
+    {
+      "id": "t1",
+      "name": "龙腾队",
+      "slogan": "龙腾盛世，所向披靡",
+      "color": "#c8423e",
+      "short": "龙"
+    },
+    {
+      "id": "t2",
+      "name": "虎跃队",
+      "slogan": "虎跃新春，勇争第一",
+      "color": "#2f6db5",
+      "short": "虎"
+    },
+    {
+      "id": "t3",
+      "name": "荔中分队",
+      "slogan": "荔中同心，并肩奋进",
+      "color": "#268a68",
+      "short": "荔"
+    },
+    {
+      "id": "t4",
+      "name": "麒麟队",
+      "slogan": "麒麟献瑞，稳中求胜",
+      "color": "#d4812c",
+      "short": "麟"
+    },
+    {
+      "id": "t5",
+      "name": "雄鹰队",
+      "slogan": "雄鹰振翅，一往无前",
+      "color": "#6a4bb5",
+      "short": "鹰"
+    }
+  ],
+  "players": [
+    {
+      "id": "p001",
+      "name": "黎长华",
+      "nickname": "黎长华",
+      "position": "门将",
+      "teamId": "t1",
+      "number": 1,
+      "participation": "娱乐交流",
+      "availability": "周一、周五均可",
+      "note": ""
+    },
+    {
+      "id": "p002",
+      "name": "何创志",
+      "nickname": "何创志 镍氢 锂电池",
+      "position": "后卫",
+      "teamId": "t1",
+      "number": 2,
+      "participation": "娱乐交流",
+      "availability": "周一晚",
+      "note": ""
+    },
+    {
+      "id": "p003",
+      "name": "刘伟",
+      "nickname": "刘伟",
+      "position": "后卫",
+      "teamId": "t1",
+      "number": 3,
+      "participation": "两者兼顾",
+      "availability": "周一、周五均可",
+      "note": ""
+    },
+    {
+      "id": "p004",
+      "name": "汤柱良",
+      "nickname": "汤生",
+      "position": "后卫",
+      "teamId": "t1",
+      "number": 4,
+      "participation": "娱乐交流",
+      "availability": "周一、周五均可",
+      "note": ""
+    },
+    {
+      "id": "p005",
+      "name": "熊智君",
+      "nickname": "C文",
+      "position": "后卫",
+      "teamId": "t1",
+      "number": 5,
+      "participation": "两者兼顾",
+      "availability": "周一、周五均可",
+      "note": ""
+    },
+    {
+      "id": "p006",
+      "name": "邱炳恺",
+      "nickname": "邱炳恺",
+      "position": "后卫",
+      "teamId": "t1",
+      "number": 5,
+      "participation": "娱乐交流",
+      "availability": "周一、周五均可",
+      "note": ""
+    },
+    {
+      "id": "p007",
+      "name": "朱海",
+      "nickname": "微一贸易 （朱海）",
+      "position": "中场",
+      "teamId": "t1",
+      "number": 7,
+      "participation": "娱乐交流",
+      "availability": "周一、周五均可",
+      "note": ""
+    },
+    {
+      "id": "p008",
+      "name": "何国相",
+      "nickname": "д M J L ��",
+      "position": "前锋",
+      "teamId": "t1",
+      "number": 8,
+      "participation": "两者兼顾",
+      "availability": "周一、周五均可",
+      "note": ""
+    },
+    {
+      "id": "p009",
+      "name": "巫建平",
+      "nickname": "微信用户3769b9",
+      "position": "前锋",
+      "teamId": "t1",
+      "number": 9,
+      "participation": "两者兼顾",
+      "availability": "周一、周五均可",
+      "note": ""
+    },
+    {
+      "id": "p010",
+      "name": "张耀文",
+      "nickname": "微信用户aefea4",
+      "position": "前锋",
+      "teamId": "t1",
+      "number": 10,
+      "participation": "娱乐交流",
+      "availability": "周一、周五均可",
+      "note": ""
+    },
+    {
+      "id": "p011",
+      "name": "何惠华",
+      "nickname": "星云",
+      "position": "后卫",
+      "teamId": "t2",
+      "number": 1,
+      "participation": "娱乐交流",
+      "availability": "周一、周五均可",
+      "note": ""
+    },
+    {
+      "id": "p012",
+      "name": "单晓峰",
+      "nickname": "XIAO😃峰",
+      "position": "后卫",
+      "teamId": "t2",
+      "number": 2,
+      "participation": "娱乐交流",
+      "availability": "周一、周五均可",
+      "note": ""
+    },
+    {
+      "id": "p013",
+      "name": "阿生",
+      "nickname": "微信用户b07d8f",
+      "position": "后卫",
+      "teamId": "t2",
+      "number": 3,
+      "participation": "娱乐交流",
+      "availability": "周一、周五均可",
+      "note": ""
+    },
+    {
+      "id": "p014",
+      "name": "陳老师",
+      "nickname": "随风奔跑",
+      "position": "后卫",
+      "teamId": "t2",
+      "number": 4,
+      "participation": "娱乐交流",
+      "availability": "周一、周五均可",
+      "note": ""
+    },
+    {
+      "id": "p015",
+      "name": "吴高文",
+      "nickname": "吴铠",
+      "position": "中场",
+      "teamId": "t2",
+      "number": 5,
+      "participation": "娱乐交流",
+      "availability": "周一、周五均可",
+      "note": ""
+    },
+    {
+      "id": "p016",
+      "name": "陈海明",
+      "nickname": "微信用户5dd645",
+      "position": "中场",
+      "teamId": "t2",
+      "number": 6,
+      "participation": "两者兼顾",
+      "availability": "周一、周五均可",
+      "note": ""
+    },
+    {
+      "id": "p017",
+      "name": "唐小西",
+      "nickname": "唐小西",
+      "position": "前锋",
+      "teamId": "t2",
+      "number": 7,
+      "participation": "竞赛为主",
+      "availability": "周一、周五均可",
+      "note": ""
+    },
+    {
+      "id": "p018",
+      "name": "杜逢明",
+      "nickname": "张佳艺",
+      "position": "前锋",
+      "teamId": "t2",
+      "number": 8,
+      "participation": "娱乐交流",
+      "availability": "周一、周五均可",
+      "note": ""
+    },
+    {
+      "id": "p019",
+      "name": "潘雄文",
+      "nickname": "蜗牛",
+      "position": "前锋",
+      "teamId": "t2",
+      "number": 9,
+      "participation": "两者兼顾",
+      "availability": "周一、周五均可",
+      "note": ""
+    },
+    {
+      "id": "p020",
+      "name": "韩永秋",
+      "nickname": "幸福太平H丫Q",
+      "position": "门将",
+      "teamId": "t3",
+      "number": 1,
+      "participation": "娱乐交流",
+      "availability": "周一、周五均可",
+      "note": ""
+    },
+    {
+      "id": "p021",
+      "name": "张海基",
+      "nickname": "CARNEGIE",
+      "position": "后卫",
+      "teamId": "t3",
+      "number": 2,
+      "participation": "娱乐交流",
+      "availability": "周一、周五均可",
+      "note": ""
+    },
+    {
+      "id": "p022",
+      "name": "彭俊聪",
+      "nickname": "微信用户99f7b9",
+      "position": "后卫",
+      "teamId": "t3",
+      "number": 3,
+      "participation": "两者兼顾",
+      "availability": "",
+      "note": ""
+    },
+    {
+      "id": "p023",
+      "name": "邓国栋",
+      "nickname": "邓",
+      "position": "后卫",
+      "teamId": "t3",
+      "number": 4,
+      "participation": "娱乐交流",
+      "availability": "周一、周五均可",
+      "note": ""
+    },
+    {
+      "id": "p024",
+      "name": "锡湖",
+      "nickname": "姚生",
+      "position": "后卫",
+      "teamId": "t3",
+      "number": 5,
+      "participation": "娱乐交流",
+      "availability": "周一、周五均可",
+      "note": ""
+    },
+    {
+      "id": "p025",
+      "name": "江海",
+      "nickname": "海笑",
+      "position": "中场",
+      "teamId": "t3",
+      "number": 6,
+      "participation": "娱乐交流",
+      "availability": "周一、周五均可",
+      "note": ""
+    },
+    {
+      "id": "p026",
+      "name": "钟福龙",
+      "nickname": "Dragon",
+      "position": "中场",
+      "teamId": "t3",
+      "number": 7,
+      "participation": "两者兼顾",
+      "availability": "周一、周五均可",
+      "note": ""
+    },
+    {
+      "id": "p027",
+      "name": "赖建宇",
+      "nickname": "赖建宇",
+      "position": "前锋",
+      "teamId": "t3",
+      "number": 8,
+      "participation": "两者兼顾",
+      "availability": "周一、周五均可",
+      "note": ""
+    },
+    {
+      "id": "p028",
+      "name": "陈文达",
+      "nickname": "无名用户",
+      "position": "前锋",
+      "teamId": "t3",
+      "number": 9,
+      "participation": "娱乐交流",
+      "availability": "周一、周五均可",
+      "note": ""
+    },
+    {
+      "id": "p029",
+      "name": "李国文",
+      "nickname": "无名用户",
+      "position": "门将",
+      "teamId": "t4",
+      "number": 1,
+      "participation": "娱乐交流",
+      "availability": "周一、周五均可",
+      "note": ""
+    },
+    {
+      "id": "p030",
+      "name": "伍伟洪",
+      "nickname": "R_yeah",
+      "position": "后卫",
+      "teamId": "t4",
+      "number": 2,
+      "participation": "娱乐交流",
+      "availability": "周一、周五均可",
+      "note": ""
+    },
+    {
+      "id": "p031",
+      "name": "徐叔光",
+      "nickname": "徐叔",
+      "position": "后卫",
+      "teamId": "t4",
+      "number": 3,
+      "participation": "娱乐交流",
+      "availability": "周一、周五均可",
+      "note": ""
+    },
+    {
+      "id": "p032",
+      "name": "王国雁",
+      "nickname": "雁南飞",
+      "position": "后卫",
+      "teamId": "t4",
+      "number": 4,
+      "participation": "两者兼顾",
+      "availability": "周一、周五均可",
+      "note": ""
+    },
+    {
+      "id": "p033",
+      "name": "龙树伟",
+      "nickname": "翻版医神",
+      "position": "后卫",
+      "teamId": "t4",
+      "number": 5,
+      "participation": "娱乐交流",
+      "availability": "周一、周五均可",
+      "note": ""
+    },
+    {
+      "id": "p034",
+      "name": "马文广",
+      "nickname": "WenGuang •Ma",
+      "position": "中场",
+      "teamId": "t4",
+      "number": 6,
+      "participation": "娱乐交流",
+      "availability": "周一、周五均可",
+      "note": ""
+    },
+    {
+      "id": "p035",
+      "name": "黎汉华",
+      "nickname": "黎汉华",
+      "position": "中场",
+      "teamId": "t4",
+      "number": 7,
+      "participation": "娱乐交流",
+      "availability": "周一、周五均可",
+      "note": ""
+    },
+    {
+      "id": "p036",
+      "name": "彭冠",
+      "nickname": "微信用户db0482",
+      "position": "前锋",
+      "teamId": "t4",
+      "number": 8,
+      "participation": "娱乐交流",
+      "availability": "",
+      "note": ""
+    },
+    {
+      "id": "p037",
+      "name": "梁承",
+      "nickname": "Liang",
+      "position": "前锋",
+      "teamId": "t4",
+      "number": 9,
+      "participation": "娱乐交流",
+      "availability": "周一、周五均可",
+      "note": ""
+    },
+    {
+      "id": "p038",
+      "name": "黄晓江",
+      "nickname": "增城笨爸爸",
+      "position": "前锋",
+      "teamId": "t4",
+      "number": 10,
+      "participation": "娱乐交流",
+      "availability": "周一、周五均可",
+      "note": ""
+    },
+    {
+      "id": "p039",
+      "name": "小树",
+      "nickname": "小树",
+      "position": "后卫",
+      "teamId": "t5",
+      "number": 1,
+      "participation": "娱乐交流",
+      "availability": "周一、周五均可",
+      "note": ""
+    },
+    {
+      "id": "p040",
+      "name": "潘伙康",
+      "nickname": "Huokang",
+      "position": "后卫",
+      "teamId": "t5",
+      "number": 2,
+      "participation": "娱乐交流",
+      "availability": "周一、周五均可",
+      "note": ""
+    },
+    {
+      "id": "p041",
+      "name": "潘景华",
+      "nickname": "潘景华",
+      "position": "后卫",
+      "teamId": "t5",
+      "number": 3,
+      "participation": "两者兼顾",
+      "availability": "周一晚",
+      "note": ""
+    },
+    {
+      "id": "p043",
+      "name": "黄成均",
+      "nickname": "黄",
+      "position": "中场",
+      "teamId": "t5",
+      "number": 5,
+      "participation": "娱乐交流",
+      "availability": "周一晚",
+      "note": ""
+    },
+    {
+      "id": "p044",
+      "name": "黎国潮",
+      "nickname": "李百万",
+      "position": "中场",
+      "teamId": "t5",
+      "number": 6,
+      "participation": "娱乐交流",
+      "availability": "周一、周五均可",
+      "note": ""
+    },
+    {
+      "id": "p045",
+      "name": "张锦新",
+      "nickname": "无名用户",
+      "position": "前锋",
+      "teamId": "t5",
+      "number": 7,
+      "participation": "娱乐交流",
+      "availability": "周一、周五均可",
+      "note": ""
+    },
+    {
+      "id": "p046",
+      "name": "梁伯有",
+      "nickname": "伯有",
+      "position": "前锋",
+      "teamId": "t5",
+      "number": 8,
+      "participation": "娱乐交流",
+      "availability": "周一晚",
+      "note": ""
+    },
+    {
+      "id": "p047",
+      "name": "钟素明",
+      "nickname": "钟鸣",
+      "position": "前锋",
+      "teamId": "t5",
+      "number": 9,
+      "participation": "娱乐交流",
+      "availability": "周一、周五均可",
+      "note": ""
+    },
+    {
+      "id": "p048",
+      "name": "陈志明",
+      "nickname": "微信用户5633db",
+      "position": "前锋",
+      "teamId": "t5",
+      "number": 10,
+      "participation": "两者兼顾",
+      "availability": "周一、周五均可",
+      "note": ""
+    },
+    {
+      "id": "pmy5nuhxewdi",
+      "name": "谭志伟",
+      "nickname": "",
+      "position": "后卫",
+      "teamId": "t5",
+      "number": 4,
+      "participation": "娱乐交流",
+      "availability": "",
+      "note": ""
+    }
+  ],
+  "announcements": [
+    {
+      "id": "amy2a4fdk3gh",
+      "title": "贺岁杯次轮战报｜龙腾雄鹰握手言和，虎跃荔中互交白卷",
+      "content": "贺岁杯第二轮战罢，足球场依旧热闹非凡。虎跃、龙腾同积 4 分居榜首，雄鹰、荔中各取 1 分紧追，麒麟继续轮空观望。\n⚽ 龙腾队 1:1 雄鹰队\n呢场两边都有靓波。雄鹰陈志明一脚任意球，精准直挂网窝，技惊四座；龙腾邱炳恺门前嗅觉敏锐，抢点补射扳平。1:1 握手言和，各取 1 分。\n一个门前抢点，一个远射技术，各有各嘅精彩；两队亦都对得起呢 1 分。\n⚽ 荔中分队 0:0 虎跃队\n呢场系门将同前锋嘅拉锯战。下半场荔中分队攻势一浪接一浪，多次有威胁射门，可惜临门一脚差啲运气；虎跃门将潘雄文继续高光发挥，高接低挡，一一化解，凭住门前神扑保住零封。\n0:0 互交白卷，虎跃稳稳拿 1 分。荔中虽然未开纪录，但场面上唔输蚀，就欠最后一脚入波。\n\n前两轮打完，虎跃、龙腾并驾齐驱，雄鹰、荔中 1 分紧追，麒麟尚未亮相。分差唔大，足球系圆嘅，下一轮样样都有可能。\n\n                                                                 荔中联足球队\n                                                             2026年12月 25 日",
+      "pinned": true,
+      "createdAt": "2026-12-25T00:55:44.600Z"
+    },
+    {
+      "id": "amxyh0ocp8dx",
+      "title": "荔中联・2027 贺岁杯首轮战报｜湿冷夜战：龙腾1球小胜，虎跃2球擒鹰",
+      "content": "12 月 21 日周一晚，夏街足球场。当晚湿冷寒风，场边冻到入骨；但兄弟们一换上波衫、踏上草皮，跑两圈就暖晒 —— 天气越冻，战意越旺。荔中联 2027 贺岁杯，就喺呢种 “冻到震、踢到热” 嘅气氛中开踢！\n\n⚽ 第一场：荔中分队 0:1 龙腾队\n\n湿冷天气下，双方开场都唔敢怠慢。荔中分队攻防有章法，可惜临门一脚差咗啲运气，个波喺门前转咗几圈，就系唔肯入网。龙腾队门将 黎长华 稳如泰山，力保城门不失、零封对手；进攻端 何国相 一箭封喉，何创志 送出关键助攻，1:0 小胜，三分稳稳落袋。黎长华赛后斩获 8.5 分，系赢波头号功臣���一。\n\n输波唔输阵，荔中分队下轮返嚟报仇！\n\n⚽ 第二场：虎跃队 2:1 雄鹰队\n\n冷天挡唔住对攻热度！虎跃队由 单晓峰、唐小西 各入一球， 吴高文 两度助攻，“喂饼” 喂到队友笑出声；雄鹰队 黎国潮 门前抢点扳回一城。虎跃门将 潘雄文 高接低挡，守住 2:1 胜果，同样以 8.5 分当选最佳之一。虎跃全取三分，雄鹰虽败犹荣。\n\n📊 首轮数据\n\n射手榜：何国相、单晓峰、唐小西、黎国潮各 1 球，四人并列 —— 四个入球四个射手，人人有份！\n助攻榜：吴高文 2 次高居榜首，何创志 1 次\n表现榜：黎长华、吴高文、潘雄文同获 8.5 分并列最佳 —— 两位赢波门将齐齐上榜，门前功夫有目共睹；何国相、单晓峰、小树、黎国潮 8 分紧随其后\n\n今晚最忙嘅，唔系入波嘅前锋，而系两位门黎长华和潘雄文：一个零封，一个守尾，都系赢波功臣。",
+      "pinned": true,
+      "createdAt": "2026-12-22T08:57:42.217Z"
+    },
+    {
+      "id": "amxstalevomw",
+      "title": "【2027 贺岁杯】文明踢波倡议",
+      "content": "尊重裁判唔好争，动作收住有风度；\n天冷热身要做足，攰咗换人唔好谷；\n失误唔好闹，兄弟唔好嬲；\n赢咗一齐狂，输咗一齐扛；\n安全第一，开心第二，胜负第三。\n12 月 21 日开波，友谊长存，快乐足球！",
+      "pinned": true,
+      "createdAt": "2026-12-18T09:54:43.303Z"
+    },
+    {
+      "id": "a_173702",
+      "title": "开赛提醒：时间 · 地点",
+      "content": "12月21日（周一）开球，1月18日（周一）收官；元旦1月1日放假不赛。\n比赛地点：夏街球场。\n每晚两场交叉进行：20:30 第一场、21:00 第二场开球，每半场30分钟。\n请提前10分钟到场热身，带好球衣装备。以球会友，快乐第一！",
+      "pinned": false,
+      "createdAt": "2026-12-18T17:37:02"
+    },
+    {
+      "id": "a1",
+      "title": "2027贺岁杯开赛公告",
+      "content": "2027贺岁杯12月21日（周一）开球，1月18日收官！7人制五队双循环，共20场、每队8场。\n每周一、周五晚20:30-22:30，元旦1/1放假不赛。请提前10分钟到场，带好球衣装备。\n以球会友，赛出水平、赛出友谊！",
+      "pinned": true,
+      "createdAt": "2026-12-04T17:02:03"
+    },
+    {
+      "id": "a2",
+      "title": "抽签分组结果已公布",
+      "content": "48名队友分入龙腾队、虎跃队���荔中分队、麒麟队、雄鹰队（三队10人、两队9人）。\n到「队伍」页看看自己的队友，约上第一场合练！",
+      "pinned": true,
+      "createdAt": "2026-12-04T17:02:03"
+    },
+    {
+      "id": "a3",
+      "title": "比赛数据录入说明",
+      "content": "每场结束后请当轮负责人录入比分、进球、助攻和球员评分，数据将在「统计」页汇总。",
+      "pinned": false,
+      "createdAt": "2026-12-04T17:02:03"
+    }
+  ],
+  "matches": [
+    {
+      "id": "m01",
+      "round": 1,
+      "date": "2026-12-21",
+      "time": "21:00",
+      "endTime": "22:30",
+      "half1": "21:00",
+      "half2": "22:00",
+      "halfMinutes": 30,
+      "format": "7人制",
+      "homeTeamId": "t2",
+      "awayTeamId": "t5",
+      "venue": "夏街猎风球场",
+      "status": "finished",
+      "homeScore": 2,
+      "awayScore": 1,
+      "note": "7人制双循环 · 单场地交叉 · 每半场30分钟"
+    },
+    {
+      "id": "m02",
+      "round": 1,
+      "date": "2026-12-21",
+      "time": "20:30",
+      "endTime": "22:30",
+      "half1": "20:30",
+      "half2": "21:30",
+      "halfMinutes": 30,
+      "format": "7人制",
+      "homeTeamId": "t3",
+      "awayTeamId": "t1",
+      "venue": "夏街猎风球场",
+      "status": "finished",
+      "homeScore": 0,
+      "awayScore": 1,
+      "note": "7人制双循环 · 单场地交叉 · 每半场30分钟"
+    },
+    {
+      "id": "m03",
+      "round": 2,
+      "date": "2026-12-24",
+      "time": "20:30",
+      "endTime": "22:30",
+      "half1": "20:30",
+      "half2": "21:30",
+      "halfMinutes": 30,
+      "format": "7人制",
+      "homeTeamId": "t1",
+      "awayTeamId": "t5",
+      "venue": "夏街猎风球场",
+      "status": "finished",
+      "homeScore": 1,
+      "awayScore": 1,
+      "note": "7人制双循环 · 单场地交叉 · 每半场30分钟"
+    },
+    {
+      "id": "m04",
+      "round": 2,
+      "date": "2026-12-24",
+      "time": "21:00",
+      "endTime": "22:30",
+      "half1": "21:00",
+      "half2": "22:00",
+      "halfMinutes": 30,
+      "format": "7人制",
+      "homeTeamId": "t2",
+      "awayTeamId": "t3",
+      "venue": "夏街猎风球场",
+      "status": "finished",
+      "homeScore": 0,
+      "awayScore": 0,
+      "note": "7人制双循环 · 单场地交叉 · 每半场30分钟"
+    },
+    {
+      "id": "m05",
+      "round": 3,
+      "date": "2026-12-28",
+      "time": "21:00",
+      "endTime": "22:30",
+      "half1": "21:00",
+      "half2": "22:00",
+      "halfMinutes": 30,
+      "format": "7人制",
+      "homeTeamId": "t4",
+      "awayTeamId": "t2",
+      "venue": "夏街猎风球场",
+      "status": "finished",
+      "homeScore": 3,
+      "awayScore": 3,
+      "note": "7人制双循环 · 单场地交叉 · 每半场30分钟"
+    },
+    {
+      "id": "m06",
+      "round": 3,
+      "date": "2026-12-28",
+      "time": "20:30",
+      "endTime": "22:30",
+      "half1": "20:30",
+      "half2": "21:30",
+      "halfMinutes": 30,
+      "format": "7人制",
+      "homeTeamId": "t5",
+      "awayTeamId": "t3",
+      "venue": "夏街猎风球场",
+      "status": "finished",
+      "homeScore": 2,
+      "awayScore": 0,
+      "note": "7人制双循环 · 单场地交叉 · 每半场30分钟"
+    },
+    {
+      "id": "m07",
+      "round": 4,
+      "date": "2026-12-30",
+      "time": "21:00",
+      "endTime": "22:30",
+      "half1": "21:00",
+      "half2": "22:00",
+      "halfMinutes": 30,
+      "format": "7人制",
+      "homeTeamId": "t4",
+      "awayTeamId": "t3",
+      "venue": "增联体育公园",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "note": "7人制双循环 · 单场地交叉 · 每半场30分钟"
+    },
+    {
+      "id": "m08",
+      "round": 4,
+      "date": "2026-12-30",
+      "time": "20:30",
+      "endTime": "22:30",
+      "half1": "20:30",
+      "half2": "21:30",
+      "halfMinutes": 30,
+      "format": "7人制",
+      "homeTeamId": "t5",
+      "awayTeamId": "t1",
+      "venue": "增联体育公园",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "note": "7人制双循环 · 单场地交叉 · 每半场30分钟"
+    },
+    {
+      "id": "m09",
+      "round": 5,
+      "date": "2027-01-04",
+      "time": "20:30",
+      "endTime": "22:30",
+      "half1": "20:30",
+      "half2": "21:30",
+      "halfMinutes": 30,
+      "format": "7人制",
+      "homeTeamId": "t1",
+      "awayTeamId": "t2",
+      "venue": "夏街猎风球场",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "note": "7人制双循环 · 单场地交叉 · 每半场30分钟"
+    },
+    {
+      "id": "m10",
+      "round": 5,
+      "date": "2027-01-04",
+      "time": "21:00",
+      "endTime": "22:30",
+      "half1": "21:00",
+      "half2": "22:00",
+      "halfMinutes": 30,
+      "format": "7人制",
+      "homeTeamId": "t4",
+      "awayTeamId": "t5",
+      "venue": "夏街猎风球场",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "note": "7人制双循环 · 单场地交叉 · 每半场30分钟"
+    },
+    {
+      "id": "m11",
+      "round": 6,
+      "date": "2027-01-06",
+      "time": "21:00",
+      "endTime": "22:30",
+      "half1": "21:00",
+      "half2": "22:00",
+      "halfMinutes": 30,
+      "format": "7人制",
+      "homeTeamId": "t1",
+      "awayTeamId": "t4",
+      "venue": "待定",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "note": "7人制双循环 · 单场地交叉 · 每半场30分钟"
+    },
+    {
+      "id": "m12",
+      "round": 6,
+      "date": "2027-01-06",
+      "time": "20:30",
+      "endTime": "22:30",
+      "half1": "20:30",
+      "half2": "21:30",
+      "halfMinutes": 30,
+      "format": "7人制",
+      "homeTeamId": "t3",
+      "awayTeamId": "t5",
+      "venue": "待定",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "note": "7人制双循环 · 单场地交叉 · 每半场30分钟"
+    },
+    {
+      "id": "m13",
+      "round": 7,
+      "date": "2027-01-08",
+      "time": "21:00",
+      "endTime": "22:30",
+      "half1": "21:00",
+      "half2": "22:00",
+      "halfMinutes": 30,
+      "format": "7人制",
+      "homeTeamId": "t3",
+      "awayTeamId": "t4",
+      "venue": "夏街猎风球场",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "note": "7人制双循环 · 单场地交叉 · 每半场30分钟"
+    },
+    {
+      "id": "m14",
+      "round": 7,
+      "date": "2027-01-08",
+      "time": "20:30",
+      "endTime": "22:30",
+      "half1": "20:30",
+      "half2": "21:30",
+      "halfMinutes": 30,
+      "format": "7人制",
+      "homeTeamId": "t2",
+      "awayTeamId": "t1",
+      "venue": "夏街猎风球场",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "note": "7人制双循环 · 单场地交叉 · 每半场30分钟"
+    },
+    {
+      "id": "m15",
+      "round": 8,
+      "date": "2027-01-11",
+      "time": "20:30",
+      "endTime": "22:30",
+      "half1": "20:30",
+      "half2": "21:30",
+      "halfMinutes": 30,
+      "format": "7人制",
+      "homeTeamId": "t5",
+      "awayTeamId": "t4",
+      "venue": "夏街猎风球场",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "note": "7人制双循环 · 单场地交叉 · 每半场30分钟"
+    },
+    {
+      "id": "m16",
+      "round": 8,
+      "date": "2027-01-11",
+      "time": "21:00",
+      "endTime": "22:30",
+      "half1": "21:00",
+      "half2": "22:00",
+      "halfMinutes": 30,
+      "format": "7人制",
+      "homeTeamId": "t3",
+      "awayTeamId": "t2",
+      "venue": "夏街猎风球场",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "note": "7人制双循环 · 单场地交叉 · 每半场30分钟"
+    },
+    {
+      "id": "m17",
+      "round": 9,
+      "date": "2027-01-15",
+      "time": "21:00",
+      "endTime": "22:30",
+      "half1": "21:00",
+      "half2": "22:00",
+      "halfMinutes": 30,
+      "format": "7人制",
+      "homeTeamId": "t4",
+      "awayTeamId": "t1",
+      "venue": "夏街猎风球场",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "note": "7人制双循环 · 单场地交叉 · 每半场30分钟"
+    },
+    {
+      "id": "m18",
+      "round": 9,
+      "date": "2027-01-15",
+      "time": "20:30",
+      "endTime": "22:30",
+      "half1": "20:30",
+      "half2": "21:30",
+      "halfMinutes": 30,
+      "format": "7人制",
+      "homeTeamId": "t5",
+      "awayTeamId": "t2",
+      "venue": "夏街猎风球场",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "note": "7人制双循环 · 单场地交叉 · 每半场30分钟"
+    },
+    {
+      "id": "m19",
+      "round": 10,
+      "date": "2027-01-18",
+      "time": "20:30",
+      "endTime": "22:30",
+      "half1": "20:30",
+      "half2": "21:30",
+      "halfMinutes": 30,
+      "format": "7人制",
+      "homeTeamId": "t1",
+      "awayTeamId": "t3",
+      "venue": "夏街猎风球场",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "note": "7人制双循环 · 单场地交叉 · 每半场30分钟"
+    },
+    {
+      "id": "m20",
+      "round": 10,
+      "date": "2027-01-18",
+      "time": "21:00",
+      "endTime": "22:30",
+      "half1": "21:00",
+      "half2": "22:00",
+      "halfMinutes": 30,
+      "format": "7人制",
+      "homeTeamId": "t2",
+      "awayTeamId": "t4",
+      "venue": "夏街猎风球场",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "note": "7人制双循环 · 单场地交叉 · 每半场30分钟"
+    }
+  ],
+  "events": [
+    {
+      "id": "emxxgd8n9kuy",
+      "matchId": "m02",
+      "type": "goal",
+      "teamId": "t1",
+      "playerId": "p008",
+      "assisterId": "p002",
+      "minute": ""
+    },
+    {
+      "id": "emxygos7xttj",
+      "matchId": "m01",
+      "type": "goal",
+      "teamId": "t2",
+      "playerId": "p012",
+      "assisterId": "p015",
+      "minute": ""
+    },
+    {
+      "id": "emxygos7xx4x",
+      "matchId": "m01",
+      "type": "goal",
+      "teamId": "t2",
+      "playerId": "p017",
+      "assisterId": "p015",
+      "minute": ""
+    },
+    {
+      "id": "emxygos7xbcd",
+      "matchId": "m01",
+      "type": "goal",
+      "teamId": "t5",
+      "playerId": "p044",
+      "assisterId": "p039",
+      "minute": ""
+    },
+    {
+      "id": "emy1rhxxi2h4",
+      "matchId": "m03",
+      "type": "goal",
+      "teamId": "t1",
+      "playerId": "p006",
+      "assisterId": "",
+      "minute": "12"
+    },
+    {
+      "id": "emy1rhxxi7ct",
+      "matchId": "m03",
+      "type": "goal",
+      "teamId": "t5",
+      "playerId": "p048",
+      "assisterId": "",
+      "minute": "29"
+    },
+    {
+      "id": "emy7h64njiya",
+      "matchId": "m06",
+      "type": "goal",
+      "teamId": "t5",
+      "playerId": "p043",
+      "assisterId": "",
+      "minute": "16"
+    },
+    {
+      "id": "emy7h64njk7p",
+      "matchId": "m06",
+      "type": "goal",
+      "teamId": "t5",
+      "playerId": "p047",
+      "assisterId": "p043",
+      "minute": "45"
+    },
+    {
+      "id": "emy7h8wlv194",
+      "matchId": "m05",
+      "type": "goal",
+      "teamId": "t4",
+      "playerId": "p031",
+      "assisterId": "",
+      "minute": "8"
+    },
+    {
+      "id": "emy7h8wlvrwi",
+      "matchId": "m05",
+      "type": "goal",
+      "teamId": "t4",
+      "playerId": "p037",
+      "assisterId": "p034",
+      "minute": "20"
+    },
+    {
+      "id": "emy7h8wlvhcf",
+      "matchId": "m05",
+      "type": "goal",
+      "teamId": "t4",
+      "playerId": "p035",
+      "assisterId": "",
+      "minute": "38"
+    },
+    {
+      "id": "emy7h8wlvgcm",
+      "matchId": "m05",
+      "type": "goal",
+      "teamId": "t2",
+      "playerId": "p016",
+      "assisterId": "",
+      "minute": "13"
+    },
+    {
+      "id": "emy7h8wlvawn",
+      "matchId": "m05",
+      "type": "goal",
+      "teamId": "t2",
+      "playerId": "p012",
+      "assisterId": "p016",
+      "minute": "25"
+    },
+    {
+      "id": "emy7h8wlvo1f",
+      "matchId": "m05",
+      "type": "goal",
+      "teamId": "t2",
+      "playerId": "p012",
+      "assisterId": "p015",
+      "minute": "55"
+    }
+  ],
+  "performances": [
+    {
+      "id": "pfmxxgd8n9gwt",
+      "matchId": "m02",
+      "playerId": "p001",
+      "teamId": "t1",
+      "rating": 8.5
+    },
+    {
+      "id": "pfmxxgd8n90jp",
+      "matchId": "m02",
+      "playerId": "p002",
+      "teamId": "t1",
+      "rating": 7
+    },
+    {
+      "id": "pfmxxgd8n9bc5",
+      "matchId": "m02",
+      "playerId": "p003",
+      "teamId": "t1",
+      "rating": 6
+    },
+    {
+      "id": "pfmxxgd8n93tv",
+      "matchId": "m02",
+      "playerId": "p004",
+      "teamId": "t1",
+      "rating": 6
+    },
+    {
+      "id": "pfmxxgd8n9j7b",
+      "matchId": "m02",
+      "playerId": "p005",
+      "teamId": "t1",
+      "rating": 7
+    },
+    {
+      "id": "pfmxxgd8n9hyx",
+      "matchId": "m02",
+      "playerId": "p006",
+      "teamId": "t1",
+      "rating": 6.5
+    },
+    {
+      "id": "pfmxxgd8n9bkw",
+      "matchId": "m02",
+      "playerId": "p007",
+      "teamId": "t1",
+      "rating": 6
+    },
+    {
+      "id": "pfmxxgd8n9l9p",
+      "matchId": "m02",
+      "playerId": "p008",
+      "teamId": "t1",
+      "rating": 8
+    },
+    {
+      "id": "pfmxxgd8n99gx",
+      "matchId": "m02",
+      "playerId": "p009",
+      "teamId": "t1",
+      "rating": 7
+    },
+    {
+      "id": "pfmxxgd8n9zab",
+      "matchId": "m02",
+      "playerId": "p010",
+      "teamId": "t1",
+      "rating": 6.5
+    },
+    {
+      "id": "pfmxxgd8n9607",
+      "matchId": "m02",
+      "playerId": "p020",
+      "teamId": "t3",
+      "rating": 7
+    },
+    {
+      "id": "pfmxxgd8n9fey",
+      "matchId": "m02",
+      "playerId": "p021",
+      "teamId": "t3",
+      "rating": 7.5
+    },
+    {
+      "id": "pfmxxgd8n9p2j",
+      "matchId": "m02",
+      "playerId": "p022",
+      "teamId": "t3",
+      "rating": 7
+    },
+    {
+      "id": "pfmxxgd8n9xzr",
+      "matchId": "m02",
+      "playerId": "p023",
+      "teamId": "t3",
+      "rating": 6
+    },
+    {
+      "id": "pfmxxgd8n9up3",
+      "matchId": "m02",
+      "playerId": "p024",
+      "teamId": "t3",
+      "rating": 6.5
+    },
+    {
+      "id": "pfmxxgd8n9jz5",
+      "matchId": "m02",
+      "playerId": "p025",
+      "teamId": "t3",
+      "rating": 7
+    },
+    {
+      "id": "pfmxxgd8n9pcf",
+      "matchId": "m02",
+      "playerId": "p026",
+      "teamId": "t3",
+      "rating": 7
+    },
+    {
+      "id": "pfmxxgd8n9v5i",
+      "matchId": "m02",
+      "playerId": "p027",
+      "teamId": "t3",
+      "rating": 7
+    },
+    {
+      "id": "pfmxxgd8n9aqn",
+      "matchId": "m02",
+      "playerId": "p028",
+      "teamId": "t3",
+      "rating": 7
+    },
+    {
+      "id": "pfmxygos7xysd",
+      "matchId": "m01",
+      "playerId": "p011",
+      "teamId": "t2",
+      "rating": 6
+    },
+    {
+      "id": "pfmxygos7xlv1",
+      "matchId": "m01",
+      "playerId": "p012",
+      "teamId": "t2",
+      "rating": 6
+    },
+    {
+      "id": "pfmxygos7x5fb",
+      "matchId": "m01",
+      "playerId": "p013",
+      "teamId": "t2",
+      "rating": 6
+    },
+    {
+      "id": "pfmxygos7xer0",
+      "matchId": "m01",
+      "playerId": "p014",
+      "teamId": "t2",
+      "rating": 6
+    },
+    {
+      "id": "pfmxygos7xlah",
+      "matchId": "m01",
+      "playerId": "p015",
+      "teamId": "t2",
+      "rating": 6
+    },
+    {
+      "id": "pfmxygos7xs3c",
+      "matchId": "m01",
+      "playerId": "p016",
+      "teamId": "t2",
+      "rating": 6
+    },
+    {
+      "id": "pfmxygos7xuef",
+      "matchId": "m01",
+      "playerId": "p017",
+      "teamId": "t2",
+      "rating": 6
+    },
+    {
+      "id": "pfmxygos7x1y2",
+      "matchId": "m01",
+      "playerId": "p018",
+      "teamId": "t2",
+      "rating": 6
+    },
+    {
+      "id": "pfmxygos7xxll",
+      "matchId": "m01",
+      "playerId": "p019",
+      "teamId": "t2",
+      "rating": 6
+    },
+    {
+      "id": "pfmxygos7x0ea",
+      "matchId": "m01",
+      "playerId": "p039",
+      "teamId": "t5",
+      "rating": 6
+    },
+    {
+      "id": "pfmxygos7xg3r",
+      "matchId": "m01",
+      "playerId": "p040",
+      "teamId": "t5",
+      "rating": 6
+    },
+    {
+      "id": "pfmxygos7xbef",
+      "matchId": "m01",
+      "playerId": "p041",
+      "teamId": "t5",
+      "rating": 6
+    },
+    {
+      "id": "pfmxygos7xou8",
+      "matchId": "m01",
+      "playerId": "p042",
+      "teamId": "t5",
+      "rating": 6
+    },
+    {
+      "id": "pfmxygos7x27d",
+      "matchId": "m01",
+      "playerId": "p043",
+      "teamId": "t5",
+      "rating": 6
+    },
+    {
+      "id": "pfmxygos7xxhh",
+      "matchId": "m01",
+      "playerId": "p044",
+      "teamId": "t5",
+      "rating": 6
+    },
+    {
+      "id": "pfmxygos7xxt2",
+      "matchId": "m01",
+      "playerId": "p045",
+      "teamId": "t5",
+      "rating": 6
+    },
+    {
+      "id": "pfmxygos7x6g1",
+      "matchId": "m01",
+      "playerId": "p046",
+      "teamId": "t5",
+      "rating": 6
+    },
+    {
+      "id": "pfmxygos7x9qm",
+      "matchId": "m01",
+      "playerId": "p047",
+      "teamId": "t5",
+      "rating": 6
+    },
+    {
+      "id": "pfmxygos7xprk",
+      "matchId": "m01",
+      "playerId": "p048",
+      "teamId": "t5",
+      "rating": 6
+    },
+    {
+      "id": "pfmy1rhxxk0f2",
+      "matchId": "m03",
+      "playerId": "p001",
+      "teamId": "t1",
+      "rating": 6
+    },
+    {
+      "id": "pfmy1rhxxkjkf",
+      "matchId": "m03",
+      "playerId": "p002",
+      "teamId": "t1",
+      "rating": 6
+    },
+    {
+      "id": "pfmy1rhxxkfzk",
+      "matchId": "m03",
+      "playerId": "p003",
+      "teamId": "t1",
+      "rating": 6
+    },
+    {
+      "id": "pfmy1rhxxk14u",
+      "matchId": "m03",
+      "playerId": "p004",
+      "teamId": "t1",
+      "rating": 6
+    },
+    {
+      "id": "pfmy1rhxxkpl6",
+      "matchId": "m03",
+      "playerId": "p005",
+      "teamId": "t1",
+      "rating": 6
+    },
+    {
+      "id": "pfmy1rhxxky6r",
+      "matchId": "m03",
+      "playerId": "p006",
+      "teamId": "t1",
+      "rating": 6
+    },
+    {
+      "id": "pfmy1rhxxk2yg",
+      "matchId": "m03",
+      "playerId": "p007",
+      "teamId": "t1",
+      "rating": 6
+    },
+    {
+      "id": "pfmy1rhxxkyk9",
+      "matchId": "m03",
+      "playerId": "p008",
+      "teamId": "t1",
+      "rating": 6
+    },
+    {
+      "id": "pfmy1rhxxkded",
+      "matchId": "m03",
+      "playerId": "p009",
+      "teamId": "t1",
+      "rating": 6
+    },
+    {
+      "id": "pfmy1rhxxk2d5",
+      "matchId": "m03",
+      "playerId": "p010",
+      "teamId": "t1",
+      "rating": 6
+    },
+    {
+      "id": "pfmy1rhxxkfp7",
+      "matchId": "m03",
+      "playerId": "p039",
+      "teamId": "t5",
+      "rating": 6
+    },
+    {
+      "id": "pfmy1rhxxk9p8",
+      "matchId": "m03",
+      "playerId": "p040",
+      "teamId": "t5",
+      "rating": 6
+    },
+    {
+      "id": "pfmy1rhxxkfu7",
+      "matchId": "m03",
+      "playerId": "p041",
+      "teamId": "t5",
+      "rating": 6
+    },
+    {
+      "id": "pfmy1rhxxkhjt",
+      "matchId": "m03",
+      "playerId": "p042",
+      "teamId": "t5",
+      "rating": 6
+    },
+    {
+      "id": "pfmy1rhxxkv2n",
+      "matchId": "m03",
+      "playerId": "p043",
+      "teamId": "t5",
+      "rating": 6
+    },
+    {
+      "id": "pfmy1rhxxkvq9",
+      "matchId": "m03",
+      "playerId": "p044",
+      "teamId": "t5",
+      "rating": 6
+    },
+    {
+      "id": "pfmy1rhxxk6na",
+      "matchId": "m03",
+      "playerId": "p045",
+      "teamId": "t5",
+      "rating": 6
+    },
+    {
+      "id": "pfmy1rhxxkazh",
+      "matchId": "m03",
+      "playerId": "p046",
+      "teamId": "t5",
+      "rating": 6
+    },
+    {
+      "id": "pfmy1rhxxkl9c",
+      "matchId": "m03",
+      "playerId": "p047",
+      "teamId": "t5",
+      "rating": 6
+    },
+    {
+      "id": "pfmy1rhxxkx2d",
+      "matchId": "m03",
+      "playerId": "p048",
+      "teamId": "t5",
+      "rating": 6
+    },
+    {
+      "id": "pfmy1rie3yo5b",
+      "matchId": "m04",
+      "playerId": "p011",
+      "teamId": "t2",
+      "rating": 6
+    },
+    {
+      "id": "pfmy1rie3yfe7",
+      "matchId": "m04",
+      "playerId": "p012",
+      "teamId": "t2",
+      "rating": 6
+    },
+    {
+      "id": "pfmy1rie3y1nl",
+      "matchId": "m04",
+      "playerId": "p013",
+      "teamId": "t2",
+      "rating": 6
+    },
+    {
+      "id": "pfmy1rie3yvdg",
+      "matchId": "m04",
+      "playerId": "p014",
+      "teamId": "t2",
+      "rating": 6
+    },
+    {
+      "id": "pfmy1rie3yzf0",
+      "matchId": "m04",
+      "playerId": "p015",
+      "teamId": "t2",
+      "rating": 6
+    },
+    {
+      "id": "pfmy1rie3y6pt",
+      "matchId": "m04",
+      "playerId": "p016",
+      "teamId": "t2",
+      "rating": 6
+    },
+    {
+      "id": "pfmy1rie3yheu",
+      "matchId": "m04",
+      "playerId": "p017",
+      "teamId": "t2",
+      "rating": 6
+    },
+    {
+      "id": "pfmy1rie3y9qo",
+      "matchId": "m04",
+      "playerId": "p018",
+      "teamId": "t2",
+      "rating": 6
+    },
+    {
+      "id": "pfmy1rie3yoe8",
+      "matchId": "m04",
+      "playerId": "p019",
+      "teamId": "t2",
+      "rating": 8.5
+    },
+    {
+      "id": "pfmy1rie3yf21",
+      "matchId": "m04",
+      "playerId": "p020",
+      "teamId": "t3",
+      "rating": 6
+    },
+    {
+      "id": "pfmy1rie3yd2s",
+      "matchId": "m04",
+      "playerId": "p021",
+      "teamId": "t3",
+      "rating": 6
+    },
+    {
+      "id": "pfmy1rie3yeq2",
+      "matchId": "m04",
+      "playerId": "p022",
+      "teamId": "t3",
+      "rating": 6
+    },
+    {
+      "id": "pfmy1rie3y71m",
+      "matchId": "m04",
+      "playerId": "p023",
+      "teamId": "t3",
+      "rating": 6
+    },
+    {
+      "id": "pfmy1rie3yprt",
+      "matchId": "m04",
+      "playerId": "p024",
+      "teamId": "t3",
+      "rating": 6
+    },
+    {
+      "id": "pfmy1rie3yo50",
+      "matchId": "m04",
+      "playerId": "p025",
+      "teamId": "t3",
+      "rating": 6
+    },
+    {
+      "id": "pfmy1rie3yzlv",
+      "matchId": "m04",
+      "playerId": "p026",
+      "teamId": "t3",
+      "rating": 6
+    },
+    {
+      "id": "pfmy1rie3yjjb",
+      "matchId": "m04",
+      "playerId": "p027",
+      "teamId": "t3",
+      "rating": 6
+    },
+    {
+      "id": "pfmy1rie3y9hj",
+      "matchId": "m04",
+      "playerId": "p028",
+      "teamId": "t3",
+      "rating": 6
+    },
+    {
+      "id": "pfmy7h64njp4u",
+      "matchId": "m06",
+      "playerId": "p020",
+      "teamId": "t3",
+      "rating": 6
+    },
+    {
+      "id": "pfmy7h64njr2a",
+      "matchId": "m06",
+      "playerId": "p021",
+      "teamId": "t3",
+      "rating": 6
+    },
+    {
+      "id": "pfmy7h64njshd",
+      "matchId": "m06",
+      "playerId": "p022",
+      "teamId": "t3",
+      "rating": 6
+    },
+    {
+      "id": "pfmy7h64njbko",
+      "matchId": "m06",
+      "playerId": "p023",
+      "teamId": "t3",
+      "rating": 6
+    },
+    {
+      "id": "pfmy7h64njbug",
+      "matchId": "m06",
+      "playerId": "p024",
+      "teamId": "t3",
+      "rating": 6
+    },
+    {
+      "id": "pfmy7h64njmaa",
+      "matchId": "m06",
+      "playerId": "p025",
+      "teamId": "t3",
+      "rating": 6
+    },
+    {
+      "id": "pfmy7h64njhdu",
+      "matchId": "m06",
+      "playerId": "p026",
+      "teamId": "t3",
+      "rating": 6
+    },
+    {
+      "id": "pfmy7h64nj79b",
+      "matchId": "m06",
+      "playerId": "p027",
+      "teamId": "t3",
+      "rating": 6
+    },
+    {
+      "id": "pfmy7h64nj4va",
+      "matchId": "m06",
+      "playerId": "p028",
+      "teamId": "t3",
+      "rating": 6
+    },
+    {
+      "id": "pfmy7h64njjse",
+      "matchId": "m06",
+      "playerId": "p039",
+      "teamId": "t5",
+      "rating": 6
+    },
+    {
+      "id": "pfmy7h64njfvt",
+      "matchId": "m06",
+      "playerId": "p040",
+      "teamId": "t5",
+      "rating": 6
+    },
+    {
+      "id": "pfmy7h64njcoq",
+      "matchId": "m06",
+      "playerId": "p041",
+      "teamId": "t5",
+      "rating": 6
+    },
+    {
+      "id": "pfmy7h64njgx1",
+      "matchId": "m06",
+      "playerId": "p043",
+      "teamId": "t5",
+      "rating": 6
+    },
+    {
+      "id": "pfmy7h64nj8i9",
+      "matchId": "m06",
+      "playerId": "p044",
+      "teamId": "t5",
+      "rating": 6
+    },
+    {
+      "id": "pfmy7h64nj69f",
+      "matchId": "m06",
+      "playerId": "p045",
+      "teamId": "t5",
+      "rating": 6
+    },
+    {
+      "id": "pfmy7h64nj8rf",
+      "matchId": "m06",
+      "playerId": "p046",
+      "teamId": "t5",
+      "rating": 6
+    },
+    {
+      "id": "pfmy7h64nj57y",
+      "matchId": "m06",
+      "playerId": "p047",
+      "teamId": "t5",
+      "rating": 6
+    },
+    {
+      "id": "pfmy7h64njuw9",
+      "matchId": "m06",
+      "playerId": "p048",
+      "teamId": "t5",
+      "rating": 6
+    },
+    {
+      "id": "pfmy7h64njjey",
+      "matchId": "m06",
+      "playerId": "pmy5nuhxewdi",
+      "teamId": "t5",
+      "rating": 6
+    },
+    {
+      "id": "pfmy7h8wlvr5u",
+      "matchId": "m05",
+      "playerId": "p011",
+      "teamId": "t2",
+      "rating": 6
+    },
+    {
+      "id": "pfmy7h8wlv15i",
+      "matchId": "m05",
+      "playerId": "p012",
+      "teamId": "t2",
+      "rating": 6
+    },
+    {
+      "id": "pfmy7h8wlvny6",
+      "matchId": "m05",
+      "playerId": "p013",
+      "teamId": "t2",
+      "rating": 6
+    },
+    {
+      "id": "pfmy7h8wlvnlt",
+      "matchId": "m05",
+      "playerId": "p014",
+      "teamId": "t2",
+      "rating": 6
+    },
+    {
+      "id": "pfmy7h8wlvm6p",
+      "matchId": "m05",
+      "playerId": "p015",
+      "teamId": "t2",
+      "rating": 6
+    },
+    {
+      "id": "pfmy7h8wlvoop",
+      "matchId": "m05",
+      "playerId": "p016",
+      "teamId": "t2",
+      "rating": 6
+    },
+    {
+      "id": "pfmy7h8wlvdu6",
+      "matchId": "m05",
+      "playerId": "p017",
+      "teamId": "t2",
+      "rating": 6
+    },
+    {
+      "id": "pfmy7h8wlvx87",
+      "matchId": "m05",
+      "playerId": "p018",
+      "teamId": "t2",
+      "rating": 6
+    },
+    {
+      "id": "pfmy7h8wlvzao",
+      "matchId": "m05",
+      "playerId": "p019",
+      "teamId": "t2",
+      "rating": 6
+    },
+    {
+      "id": "pfmy7h8wlvfrl",
+      "matchId": "m05",
+      "playerId": "p029",
+      "teamId": "t4",
+      "rating": 6
+    },
+    {
+      "id": "pfmy7h8wlvcg3",
+      "matchId": "m05",
+      "playerId": "p030",
+      "teamId": "t4",
+      "rating": 6
+    },
+    {
+      "id": "pfmy7h8wlvxcb",
+      "matchId": "m05",
+      "playerId": "p031",
+      "teamId": "t4",
+      "rating": 6
+    },
+    {
+      "id": "pfmy7h8wlv6jj",
+      "matchId": "m05",
+      "playerId": "p032",
+      "teamId": "t4",
+      "rating": 6
+    },
+    {
+      "id": "pfmy7h8wlvhom",
+      "matchId": "m05",
+      "playerId": "p033",
+      "teamId": "t4",
+      "rating": 6
+    },
+    {
+      "id": "pfmy7h8wlvw4v",
+      "matchId": "m05",
+      "playerId": "p034",
+      "teamId": "t4",
+      "rating": 6
+    },
+    {
+      "id": "pfmy7h8wlvdh6",
+      "matchId": "m05",
+      "playerId": "p035",
+      "teamId": "t4",
+      "rating": 6
+    },
+    {
+      "id": "pfmy7h8wlv65z",
+      "matchId": "m05",
+      "playerId": "p036",
+      "teamId": "t4",
+      "rating": 6
+    },
+    {
+      "id": "pfmy7h8wlv306",
+      "matchId": "m05",
+      "playerId": "p037",
+      "teamId": "t4",
+      "rating": 6
+    },
+    {
+      "id": "pfmy7h8wlvj12",
+      "matchId": "m05",
+      "playerId": "p038",
+      "teamId": "t4",
+      "rating": 6
+    }
+  ],
+  "fees": [
+    {
+      "id": "fmy1rge7h7je",
+      "date": "2026-12-24",
+      "type": "expense",
+      "category": "场地费水费",
+      "amount": 660,
+      "payer": "钟福龙",
+      "note": "第二轮"
+    },
+    {
+      "id": "fmxxgf0lrolj",
+      "date": "2026-12-21",
+      "type": "expense",
+      "category": "场地费600元",
+      "amount": 600,
+      "payer": "钟福龙",
+      "note": ""
+    },
+    {
+      "id": "fmxln8ien6oa",
+      "date": "2026-12-13",
+      "type": "expense",
+      "category": "运动药品",
+      "amount": 140,
+      "payer": "钟福龙",
+      "note": "云南白药气雾剂、急救箱、冰袋、喷雾"
+    },
+    {
+      "id": "fmxbx3p0m80v",
+      "date": "2026-12-06",
+      "type": "expense",
+      "category": "3副守门员手套",
+      "amount": 221,
+      "payer": "钟福龙",
+      "note": ""
+    },
+    {
+      "id": "fmxbx2jqei05",
+      "date": "2026-12-05",
+      "type": "income",
+      "category": "48人报名费",
+      "amount": 9600,
+      "payer": "钟福龙",
+      "note": ""
+    }
+  ],
+  "media": [
+    {
+      "id": "mdmxxh7sjjgft",
+      "type": "image",
+      "title": "精彩瞬间",
+      "caption": "",
+      "url": "/uploads/50fce1c97d54410dc12b0f4505405b97.jpg",
+      "size": 10000552,
+      "createdAt": "2026-12-21T16:15:28.063Z"
+    },
+    {
+      "id": "mdmxxh7mrmsv7",
+      "type": "image",
+      "title": "精彩瞬间",
+      "caption": "",
+      "url": "/uploads/c2347ffe13dbdf6ab66ea11d0a0f9532.jpg",
+      "size": 8703402,
+      "createdAt": "2026-12-21T16:15:20.578Z"
+    }
+  ],
+  "settings": {
+    "publicBaseUrl": ""
+  }
+}

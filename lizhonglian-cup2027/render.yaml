@@ -1,0 +1,11 @@
+# Render 免费套餐配置：固定 https 地址，二维码一次生成长期有效
+# 管理口令请在 Render 服务面板 Environment 中手动添加 ADMIN_CODE（与本机口令一致或自定义）
+services:
+  - type: web
+    name: lizhonglian-cup2027
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    envVars:
+      - key: DATA_DIR
+        value: /app/data

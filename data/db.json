@@ -579,6 +579,13 @@
   ],
   "announcements": [
     {
+      "id": "amydybm86hi4",
+      "title": "荔中联贺岁杯・第 4 轮战报",
+      "content": "猎风足球场，夜色正好，老友相聚；第 4 轮两场好戏，除咗比分，更有一箩筐值得回味嘅镜头。\n雄鹰 1:2 龙腾：上半场互交白卷，下半场风云突变。邱炳恺助攻张耀文先开纪录，张耀文造点、何国相命中，龙腾两球领先；巫建平再造点，何国相第二粒却被门将谭志伟飞身扑出 —— 呢一扑，值得全场掌声！雄鹰冇被打沉，连续配合下陈志明助攻黄金树追回一城，终场 1:2，虽败犹荣。\n\n荔中分队 2:1 麒麟：荔中上半场火力全开，两失良机后江海抽射破网；下半场江海梅开二度，钟福龙扣过后卫斜传空位，江海惜射中柱，错失帽子戏法 —— 队友上前拍肩，冇人怪佢。麒麟队黎汉华助攻龙树伟追回一球，完场前双方机会虽未把握，拼劲十足。\n\n一场波，有领先嘅从容，有神扑嘅高光，有憾失嘅可惜，更有落后唔低头嘅骨气。胜负写在记分牌，情谊留在绿茵场；夜灯之下，每个人都被看见，继续热爱，下轮再会！",
+      "pinned": true,
+      "createdAt": "2027-01-02T04:58:38.790Z"
+    },
+    {
       "id": "amy8mxmu6jr7",
       "title": "荔中联 2027 贺岁杯・第 3 轮战报",
       "content": "12 月 28 号（周一）晚，夏街猎风足球场灯火通明，贺岁杯第 3 轮如期开打。一晚两场戏，一场稳扎稳打，一场荡气回肠，一齐睇返当晚战况。\n\n雄鹰队 2:0 荔中分队\n\n上半场双方谨慎试探，雄鹰队黄成均把握机会先拔头筹，为球队打开纪录，半场 1:0。\n\n换边再战，荔中分队围着对方禁区强攻，可惜临门一脚欠奉；加上阵中无人可轮换，踢到后半段疲态尽显，跑位追防都慢了半拍。雄鹰队稳住阵脚，黄成均送出助攻，钟素明门前建功，再下一城把胜局锁定，最终雄鹰 2:0 全取三分。\n\n 虎跃队 3:3 麒麟队\n\n呢场先系今晚压轴好戏，双方大打对攻，入球接踵而至。\n\n上半场，虎跃队陈海明首开纪录 1:0；麒麟队徐叔光很快还以颜色，扳平 1:1，半场重回同一起跑线。\n\n下半场，麒麟队黎汉华一脚任意球直挂死角，再度领先 2:1；其后马文广拗腰射门，对方门将扑救脱手，梁承反应最快门前捡漏，把比分改写为 3:1。\n\n眼看麒麟队两球在手、胜券在握，点知最后 3 分钟风云突变 —— 虎跃队单晓峰挺身而出，梅开二度连追两球；尾段更系吴高文妙传助攻，单晓峰一锤定音，绝平麒麟，3:3 完场！\n\n绿茵场上有起有落，有领先被追平，亦有顽强翻盘。贺岁杯踢到第三轮，大家越踢越投入，以球会友、快乐为先。下一轮再见，祝各位脚风顺利、无伤无停！",
@@ -757,9 +764,9 @@
       "homeTeamId": "t4",
       "awayTeamId": "t3",
       "venue": "夏街猎风球场",
-      "status": "scheduled",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 1,
+      "awayScore": 2,
       "note": "7人制双循环 · 单场地交叉 · 每半场30分钟"
     },
     {
@@ -775,9 +782,9 @@
       "homeTeamId": "t5",
       "awayTeamId": "t1",
       "venue": "夏街猎风球场",
-      "status": "scheduled",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 1,
+      "awayScore": 2,
       "note": "7人制双循环 · 单场地交叉 · 每半场30分钟"
     },
     {
@@ -1123,6 +1130,60 @@
       "playerId": "p012",
       "assisterId": "p015",
       "minute": "55"
+    },
+    {
+      "id": "emydtwsii1bw",
+      "matchId": "m08",
+      "type": "goal",
+      "teamId": "t1",
+      "playerId": "p010",
+      "assisterId": "p006",
+      "minute": "16"
+    },
+    {
+      "id": "emydtwsii0m5",
+      "matchId": "m08",
+      "type": "goal",
+      "teamId": "t1",
+      "playerId": "p008",
+      "assisterId": "",
+      "minute": "21"
+    },
+    {
+      "id": "emydtwsiiiif",
+      "matchId": "m08",
+      "type": "goal",
+      "teamId": "t5",
+      "playerId": "p039",
+      "assisterId": "p048",
+      "minute": "28"
+    },
+    {
+      "id": "emydwul6umhl",
+      "matchId": "m07",
+      "type": "goal",
+      "teamId": "t3",
+      "playerId": "p025",
+      "assisterId": "",
+      "minute": "25"
+    },
+    {
+      "id": "emydwul6u4n8",
+      "matchId": "m07",
+      "type": "goal",
+      "teamId": "t3",
+      "playerId": "p025",
+      "assisterId": "p027",
+      "minute": "38"
+    },
+    {
+      "id": "emydwul6ut1a",
+      "matchId": "m07",
+      "type": "goal",
+      "teamId": "t4",
+      "playerId": "p033",
+      "assisterId": "p035",
+      "minute": "57"
     }
   ],
   "performances": [
@@ -1920,6 +1981,279 @@
     {
       "id": "pfmy7h8wlvj12",
       "matchId": "m05",
+      "playerId": "p038",
+      "teamId": "t4",
+      "rating": 6
+    },
+    {
+      "id": "pfmydtwsii0av",
+      "matchId": "m08",
+      "playerId": "p001",
+      "teamId": "t1",
+      "rating": 6
+    },
+    {
+      "id": "pfmydtwsiikcu",
+      "matchId": "m08",
+      "playerId": "p002",
+      "teamId": "t1",
+      "rating": 6
+    },
+    {
+      "id": "pfmydtwsii4ns",
+      "matchId": "m08",
+      "playerId": "p003",
+      "teamId": "t1",
+      "rating": 6
+    },
+    {
+      "id": "pfmydtwsiis69",
+      "matchId": "m08",
+      "playerId": "p004",
+      "teamId": "t1",
+      "rating": 6
+    },
+    {
+      "id": "pfmydtwsiiops",
+      "matchId": "m08",
+      "playerId": "p005",
+      "teamId": "t1",
+      "rating": 6
+    },
+    {
+      "id": "pfmydtwsiikcp",
+      "matchId": "m08",
+      "playerId": "p006",
+      "teamId": "t1",
+      "rating": 6
+    },
+    {
+      "id": "pfmydtwsiixi1",
+      "matchId": "m08",
+      "playerId": "p007",
+      "teamId": "t1",
+      "rating": 6
+    },
+    {
+      "id": "pfmydtwsiic22",
+      "matchId": "m08",
+      "playerId": "p008",
+      "teamId": "t1",
+      "rating": 6
+    },
+    {
+      "id": "pfmydtwsiif1k",
+      "matchId": "m08",
+      "playerId": "p009",
+      "teamId": "t1",
+      "rating": 6
+    },
+    {
+      "id": "pfmydtwsiiiwv",
+      "matchId": "m08",
+      "playerId": "p010",
+      "teamId": "t1",
+      "rating": 6
+    },
+    {
+      "id": "pfmydtwsiiqz5",
+      "matchId": "m08",
+      "playerId": "p039",
+      "teamId": "t5",
+      "rating": 6
+    },
+    {
+      "id": "pfmydtwsii98b",
+      "matchId": "m08",
+      "playerId": "p040",
+      "teamId": "t5",
+      "rating": 6
+    },
+    {
+      "id": "pfmydtwsii48u",
+      "matchId": "m08",
+      "playerId": "p041",
+      "teamId": "t5",
+      "rating": 6
+    },
+    {
+      "id": "pfmydtwsiiett",
+      "matchId": "m08",
+      "playerId": "p043",
+      "teamId": "t5",
+      "rating": 6
+    },
+    {
+      "id": "pfmydtwsii983",
+      "matchId": "m08",
+      "playerId": "p044",
+      "teamId": "t5",
+      "rating": 6
+    },
+    {
+      "id": "pfmydtwsiiinp",
+      "matchId": "m08",
+      "playerId": "p045",
+      "teamId": "t5",
+      "rating": 6
+    },
+    {
+      "id": "pfmydtwsiix5b",
+      "matchId": "m08",
+      "playerId": "p046",
+      "teamId": "t5",
+      "rating": 6
+    },
+    {
+      "id": "pfmydtwsiizzs",
+      "matchId": "m08",
+      "playerId": "p047",
+      "teamId": "t5",
+      "rating": 6
+    },
+    {
+      "id": "pfmydtwsiimq4",
+      "matchId": "m08",
+      "playerId": "p048",
+      "teamId": "t5",
+      "rating": 6
+    },
+    {
+      "id": "pfmydtwsii1w6",
+      "matchId": "m08",
+      "playerId": "pmy5nuhxewdi",
+      "teamId": "t5",
+      "rating": 6
+    },
+    {
+      "id": "pfmydwul6u7v6",
+      "matchId": "m07",
+      "playerId": "p020",
+      "teamId": "t3",
+      "rating": 6
+    },
+    {
+      "id": "pfmydwul6uy8f",
+      "matchId": "m07",
+      "playerId": "p021",
+      "teamId": "t3",
+      "rating": 6
+    },
+    {
+      "id": "pfmydwul6udbv",
+      "matchId": "m07",
+      "playerId": "p022",
+      "teamId": "t3",
+      "rating": 6
+    },
+    {
+      "id": "pfmydwul6ubz5",
+      "matchId": "m07",
+      "playerId": "p023",
+      "teamId": "t3",
+      "rating": 6
+    },
+    {
+      "id": "pfmydwul6uhr3",
+      "matchId": "m07",
+      "playerId": "p024",
+      "teamId": "t3",
+      "rating": 6
+    },
+    {
+      "id": "pfmydwul6u7xy",
+      "matchId": "m07",
+      "playerId": "p025",
+      "teamId": "t3",
+      "rating": 6
+    },
+    {
+      "id": "pfmydwul6ujj4",
+      "matchId": "m07",
+      "playerId": "p026",
+      "teamId": "t3",
+      "rating": 6
+    },
+    {
+      "id": "pfmydwul6unve",
+      "matchId": "m07",
+      "playerId": "p027",
+      "teamId": "t3",
+      "rating": 6
+    },
+    {
+      "id": "pfmydwul6uqds",
+      "matchId": "m07",
+      "playerId": "p028",
+      "teamId": "t3",
+      "rating": 6
+    },
+    {
+      "id": "pfmydwul6un8z",
+      "matchId": "m07",
+      "playerId": "p029",
+      "teamId": "t4",
+      "rating": 6
+    },
+    {
+      "id": "pfmydwul6u49h",
+      "matchId": "m07",
+      "playerId": "p030",
+      "teamId": "t4",
+      "rating": 6
+    },
+    {
+      "id": "pfmydwul6u6c5",
+      "matchId": "m07",
+      "playerId": "p031",
+      "teamId": "t4",
+      "rating": 6
+    },
+    {
+      "id": "pfmydwul6ulqt",
+      "matchId": "m07",
+      "playerId": "p032",
+      "teamId": "t4",
+      "rating": 6
+    },
+    {
+      "id": "pfmydwul6udsx",
+      "matchId": "m07",
+      "playerId": "p033",
+      "teamId": "t4",
+      "rating": 6
+    },
+    {
+      "id": "pfmydwul6uqg2",
+      "matchId": "m07",
+      "playerId": "p034",
+      "teamId": "t4",
+      "rating": 6
+    },
+    {
+      "id": "pfmydwul6u4cb",
+      "matchId": "m07",
+      "playerId": "p035",
+      "teamId": "t4",
+      "rating": 6
+    },
+    {
+      "id": "pfmydwul6u6lz",
+      "matchId": "m07",
+      "playerId": "p036",
+      "teamId": "t4",
+      "rating": 6
+    },
+    {
+      "id": "pfmydwul6uowb",
+      "matchId": "m07",
+      "playerId": "p037",
+      "teamId": "t4",
+      "rating": 6
+    },
+    {
+      "id": "pfmydwul6uvhi",
+      "matchId": "m07",
       "playerId": "p038",
       "teamId": "t4",
       "rating": 6
